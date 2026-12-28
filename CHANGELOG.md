@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.16.3](https://github.com/Kong/vscode-konnect-portal/compare/v1.16.2...v1.16.3) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies with stable versions (patch) ([#73](https://github.com/Kong/vscode-konnect-portal/issues/73)) ([ea9ec2d](https://github.com/Kong/vscode-konnect-portal/commit/ea9ec2de3893b9b6a3723ab187226e5a4d6f3981))
+
 ## [1.16.2](https://github.com/Kong/vscode-konnect-portal/compare/v1.16.0...v1.16.2) (2026-12-20)
 
 ## [1.16.1](https://github.com/Kong/vscode-konnect-portal/compare/v1.16.0...v1.16.1) (2026-12-08)
